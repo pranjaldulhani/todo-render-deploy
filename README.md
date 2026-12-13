@@ -13,4 +13,4 @@ Todo app with Spring Boot REST API (session login) and HTML/CSS/JS frontend, dep
 - Dockerfile - build and run config for Render
 
 ## Live URL
-(add after deploy)
+https://todo-render-deploy-l1ks.onrender.com
