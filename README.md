@@ -8,7 +8,7 @@ https://todo-render-deploy-l1ks.onrender.com
 > Note: This app runs on Render's free plan, so the first load may take up to a minute while the service wakes up.
 
 ## 🎥 Video Walkthrough
-VIDEO_LINK_HERE
+https://youtu.be/bf5vIvmGcxE
 
 ## 📸 Screenshots
 
